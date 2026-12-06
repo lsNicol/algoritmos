@@ -1,0 +1,5 @@
+# binários gerados pelo modo CP (arquivos sem extensão, ao lado do .cpp)
+*
+!*/
+!*.*
+!.gitignore
