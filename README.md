@@ -20,9 +20,9 @@ Files are named `<id>-<problem-name>.<ext>` (4-digit id), e.g. `beecrowd/1001-ex
 | beecrowd | 1 |
 | leetcode | 0 |
 | professora | 2 |
-| claude | 0 |
+| claude | 2 |
 | proprio | 1 |
-| **Total** | **5** |
+| **Total** | **7** |
 <!-- STATS:END -->
 
 ---
