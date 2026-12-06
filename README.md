@@ -21,8 +21,8 @@ Files are named `<id>-<problem-name>.<ext>` (4-digit id), e.g. `beecrowd/1001-ex
 | leetcode | 0 |
 | professora | 2 |
 | claude | 0 |
-| proprio | 0 |
-| **Total** | **4** |
+| proprio | 1 |
+| **Total** | **5** |
 <!-- STATS:END -->
 
 ---
